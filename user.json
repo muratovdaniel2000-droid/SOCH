@@ -1,0 +1,20 @@
+[
+  {
+    "username": "Gribochik",
+    "password": "1111",
+    "name": "Грибочiк",
+    "email": "Gribochik@example.com"
+  },
+  {
+    "username": "Gnomik",
+    "password": "2222",
+    "name": "Гномiк",
+    "email": "Gnomik@example.com"
+  },
+  {
+    "username": "Teremok",
+    "password": "3333",
+    "name": "Теремок",
+    "email": "Teremok@example.com"
+  }
+]
